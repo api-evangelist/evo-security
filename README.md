@@ -64,23 +64,79 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EVO Security Group AG is a Swiss-based security firm specializing in vehicle asset recovery, investigations, and financial sector services. With over 10 years of experience, they operate Europe‑wide, offering vehicle repossession, investigative services, and consulting for finance industry clients.
+EVO Security – Ihr Partner in Sachen Sicherheit, a Swiss-based company offering vehicle asset recovery, investigations, and financial sector services across Europe. With over a decade of experience, they provide vehicle repossession, investigative support, and consulting for finance industry clients, emphasizing security and compliance.
 
-**Areas:** Company
+**Areas:** Company · Security · VehicleRecovery · Investigations · Finance
 
 ## EVO Security on APIs.io
 
 Everything profiled for EVO Security is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/evo-security/](https://apis.io/providers/evo-security/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [EVO Security Domain Security](https://apis.io/security/evo-security/evo-security-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://evo-security.com/)
+- [Documentation](https://evo-security.com/images/docs/bewerbungsformular.pdf)
+- [Privacy policy](https://evo-security.com/datenschutz)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/evo-security/](https://apis.io/providers/evo-security/).
+**Kin Score 6.4** — minimal · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 44.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 8.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/evo-security/](https://apis.io/providers/evo-security/).
 
 ## How this profile is made
 
